@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Наурыз көже ойыны</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="game-title">Наурыз көже ойыны</h1>
+
+    <div id="check-mark">
+        <p>✅ Мереке құтты болсын!</p>
+        <button id="restart-btn" onclick="location.reload()">Қайтадан</button>
+    </div>
+
+    <div id="game-field">
+        <div class="ornament top-left"></div>
+        <div class="ornament bottom-right"></div>
+
+        <div id="pot-container">
+            <img src="kazan.png" id="kazan-img" alt="Қазан">
+        </div>
+
+        <div class="item correct" style="top: 15%; left: 5%;"><img src="et.png"><span class="item-label">Ет</span></div>
+        <div class="item correct" style="top: 32%; left: 5%;"><img src="su.png"><span class="item-label">Су</span></div>
+        <div class="item correct" style="top: 49%; left: 5%;"><img src="tuz.png"><span class="item-label">Тұз</span></div>
+        <div class="item correct" style="top: 66%; left: 5%;"><img src="sut.png"><span class="item-label">Сүт</span></div>
+        <div class="item correct" style="top: 20%; left: 20%;"><img src="bidai.png"><span class="item-label">Бидай</span></div>
+        <div class="item correct" style="top: 42%; left: 20%;"><img src="tary.png"><span class="item-label">Тары</span></div>
+        <div class="item correct" style="top: 64%; left: 20%;"><img src="kurish.png"><span class="item-label">Күріш</span></div>
+
+        <div class="item wrong" style="top: 15%; right: 5%;"><img src="alma.png"><span class="item-label">Алма</span></div>
+        <div class="item wrong" style="top: 35%; right: 5%;"><img src="kampit.png"><span class="item-label">Кәмпит</span></div>
+        <div class="item wrong" style="top: 55%; right: 5%;"><img src="zhumurtka.png"><span class="item-label">Жұмыртқа</span></div>
+        <div class="item wrong" style="top: 75%; right: 5%;"><img src="sabiz.png"><span class="item-label">Сәбіз</span></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
